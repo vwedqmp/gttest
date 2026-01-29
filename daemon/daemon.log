@@ -1,0 +1,24 @@
+2026/01/30 07:47:26 Loaded patrol config from /root/gt/mayor/daemon.json
+2026/01/30 07:47:26 Daemon starting (PID 2931)
+2026/01/30 07:47:26 Daemon running, recovery heartbeat interval 3m0s
+2026/01/30 07:47:26 Feed curator started
+2026/01/30 07:47:26 Convoy watcher started
+2026/01/30 07:47:26 Heartbeat starting (recovery-focused)
+2026/01/30 07:47:26 Spawning Boot for triage...
+2026/01/30 07:47:26 Boot spawned successfully
+2026/01/30 07:47:28 Heartbeat complete (#1)
+2026/01/30 07:48:01 Received signal terminated, shutting down
+2026/01/30 07:48:01 Daemon shutting down
+2026/01/30 07:48:01 Feed curator stopped
+2026/01/30 07:48:01 convoy watcher: bd activity error: signal: killed, restarting in 5s
+2026/01/30 07:48:01 Convoy watcher stopped
+2026/01/30 07:48:01 Daemon stopped
+2026/01/30 07:49:29 Loaded patrol config from /root/gt/mayor/daemon.json
+2026/01/30 07:49:29 Daemon starting (PID 3858)
+2026/01/30 07:49:29 Daemon running, recovery heartbeat interval 3m0s
+2026/01/30 07:49:29 Feed curator started
+2026/01/30 07:49:29 Convoy watcher started
+2026/01/30 07:49:29 Heartbeat starting (recovery-focused)
+2026/01/30 07:49:29 Spawning Boot for triage...
+2026/01/30 07:49:29 Boot spawned successfully
+2026/01/30 07:49:30 Heartbeat complete (#1)
